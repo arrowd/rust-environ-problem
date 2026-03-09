@@ -1,6 +1,6 @@
-void tickle_env_from_rust(void);
+const char* tickle_env_from_rust(void);
 
-void foo(void)
+const char* foo(void)
 {
-    tickle_env_from_rust();
+    return tickle_env_from_rust();
 }
